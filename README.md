@@ -2,7 +2,7 @@
 
 ## 🛠️ Tech Stack I Use
 
-Claude, GPT, Gemini, GLM
+Claude Pro, GPT Plus, Gemini Pro, GLM
 
 ## 📫 Connect With Me
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?style=flat&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/meng-navid/)
